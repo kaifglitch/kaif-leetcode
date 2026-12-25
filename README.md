@@ -20,6 +20,7 @@
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/kaifglitch/kaif-leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/kaifglitch/kaif-leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1882-process-tasks-using-servers](https://github.com/kaifglitch/kaif-leetcode/tree/master/1882-process-tasks-using-servers) |
+| [1929-concatenation-of-array](https://github.com/kaifglitch/kaif-leetcode/tree/master/1929-concatenation-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/kaifglitch/kaif-leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/kaifglitch/kaif-leetcode/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/kaifglitch/kaif-leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -241,6 +242,7 @@
 |  |
 | ------- |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/kaifglitch/kaif-leetcode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+| [1929-concatenation-of-array](https://github.com/kaifglitch/kaif-leetcode/tree/master/1929-concatenation-of-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/kaifglitch/kaif-leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/kaifglitch/kaif-leetcode/tree/master/3498-reverse-degree-of-a-string) |
 ## Segment Tree
