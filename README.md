@@ -63,6 +63,7 @@
 | ------- |
 | [0015-3sum](https://github.com/kaifglitch/kaif-leetcode/tree/master/0015-3sum) |
 | [0217-contains-duplicate](https://github.com/kaifglitch/kaif-leetcode/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/kaifglitch/kaif-leetcode/tree/master/0242-valid-anagram) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/kaifglitch/kaif-leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1096-brace-expansion-ii](https://github.com/kaifglitch/kaif-leetcode/tree/master/1096-brace-expansion-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/kaifglitch/kaif-leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -97,6 +98,7 @@
 | [0001-two-sum](https://github.com/kaifglitch/kaif-leetcode/tree/master/0001-two-sum) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/kaifglitch/kaif-leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0217-contains-duplicate](https://github.com/kaifglitch/kaif-leetcode/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/kaifglitch/kaif-leetcode/tree/master/0242-valid-anagram) |
 | [1096-brace-expansion-ii](https://github.com/kaifglitch/kaif-leetcode/tree/master/1096-brace-expansion-ii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/kaifglitch/kaif-leetcode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/kaifglitch/kaif-leetcode/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -126,6 +128,7 @@
 | [0022-generate-parentheses](https://github.com/kaifglitch/kaif-leetcode/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/kaifglitch/kaif-leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/kaifglitch/kaif-leetcode/tree/master/0125-valid-palindrome) |
+| [0242-valid-anagram](https://github.com/kaifglitch/kaif-leetcode/tree/master/0242-valid-anagram) |
 | [0678-valid-parenthesis-string](https://github.com/kaifglitch/kaif-leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/kaifglitch/kaif-leetcode/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/kaifglitch/kaif-leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
