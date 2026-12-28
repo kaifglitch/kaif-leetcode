@@ -13,6 +13,7 @@
 | [0217-contains-duplicate](https://github.com/kaifglitch/kaif-leetcode/tree/master/0217-contains-duplicate) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/kaifglitch/kaif-leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/kaifglitch/kaif-leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0697-degree-of-an-array](https://github.com/kaifglitch/kaif-leetcode/tree/master/0697-degree-of-an-array) |
 | [0835-image-overlap](https://github.com/kaifglitch/kaif-leetcode/tree/master/0835-image-overlap) |
 | [1254-number-of-closed-islands](https://github.com/kaifglitch/kaif-leetcode/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/kaifglitch/kaif-leetcode/tree/master/1267-count-servers-that-communicate) |
@@ -101,6 +102,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/kaifglitch/kaif-leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0217-contains-duplicate](https://github.com/kaifglitch/kaif-leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/kaifglitch/kaif-leetcode/tree/master/0242-valid-anagram) |
+| [0697-degree-of-an-array](https://github.com/kaifglitch/kaif-leetcode/tree/master/0697-degree-of-an-array) |
 | [1096-brace-expansion-ii](https://github.com/kaifglitch/kaif-leetcode/tree/master/1096-brace-expansion-ii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/kaifglitch/kaif-leetcode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/kaifglitch/kaif-leetcode/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
