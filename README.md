@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/kaifglitch/kaif-leetcode/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/kaifglitch/kaif-leetcode/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/kaifglitch/kaif-leetcode/tree/master/0015-3sum) |
+| [0053-maximum-subarray](https://github.com/kaifglitch/kaif-leetcode/tree/master/0053-maximum-subarray) |
 | [0136-single-number](https://github.com/kaifglitch/kaif-leetcode/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/kaifglitch/kaif-leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0217-contains-duplicate](https://github.com/kaifglitch/kaif-leetcode/tree/master/0217-contains-duplicate) |
@@ -170,6 +171,7 @@
 | ------- |
 | [0022-generate-parentheses](https://github.com/kaifglitch/kaif-leetcode/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/kaifglitch/kaif-leetcode/tree/master/0032-longest-valid-parentheses) |
+| [0053-maximum-subarray](https://github.com/kaifglitch/kaif-leetcode/tree/master/0053-maximum-subarray) |
 | [0678-valid-parenthesis-string](https://github.com/kaifglitch/kaif-leetcode/tree/master/0678-valid-parenthesis-string) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/kaifglitch/kaif-leetcode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/kaifglitch/kaif-leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -329,6 +331,7 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/kaifglitch/kaif-leetcode/tree/master/0053-maximum-subarray) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/kaifglitch/kaif-leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Binary Indexed Tree
 |  |
