@@ -13,6 +13,7 @@
 | [0217-contains-duplicate](https://github.com/kaifglitch/kaif-leetcode/tree/master/0217-contains-duplicate) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/kaifglitch/kaif-leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/kaifglitch/kaif-leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0560-subarray-sum-equals-k](https://github.com/kaifglitch/kaif-leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0697-degree-of-an-array](https://github.com/kaifglitch/kaif-leetcode/tree/master/0697-degree-of-an-array) |
 | [0835-image-overlap](https://github.com/kaifglitch/kaif-leetcode/tree/master/0835-image-overlap) |
 | [1254-number-of-closed-islands](https://github.com/kaifglitch/kaif-leetcode/tree/master/1254-number-of-closed-islands) |
@@ -103,6 +104,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/kaifglitch/kaif-leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0217-contains-duplicate](https://github.com/kaifglitch/kaif-leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/kaifglitch/kaif-leetcode/tree/master/0242-valid-anagram) |
+| [0560-subarray-sum-equals-k](https://github.com/kaifglitch/kaif-leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0697-degree-of-an-array](https://github.com/kaifglitch/kaif-leetcode/tree/master/0697-degree-of-an-array) |
 | [1096-brace-expansion-ii](https://github.com/kaifglitch/kaif-leetcode/tree/master/1096-brace-expansion-ii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/kaifglitch/kaif-leetcode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -241,6 +243,7 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [0560-subarray-sum-equals-k](https://github.com/kaifglitch/kaif-leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [1480-running-sum-of-1d-array](https://github.com/kaifglitch/kaif-leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/kaifglitch/kaif-leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/kaifglitch/kaif-leetcode/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
