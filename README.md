@@ -16,6 +16,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/kaifglitch/kaif-leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/kaifglitch/kaif-leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0697-degree-of-an-array](https://github.com/kaifglitch/kaif-leetcode/tree/master/0697-degree-of-an-array) |
+| [0724-find-pivot-index](https://github.com/kaifglitch/kaif-leetcode/tree/master/0724-find-pivot-index) |
 | [0835-image-overlap](https://github.com/kaifglitch/kaif-leetcode/tree/master/0835-image-overlap) |
 | [1254-number-of-closed-islands](https://github.com/kaifglitch/kaif-leetcode/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/kaifglitch/kaif-leetcode/tree/master/1267-count-servers-that-communicate) |
@@ -247,6 +248,7 @@
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/kaifglitch/kaif-leetcode/tree/master/0560-subarray-sum-equals-k) |
+| [0724-find-pivot-index](https://github.com/kaifglitch/kaif-leetcode/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/kaifglitch/kaif-leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/kaifglitch/kaif-leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/kaifglitch/kaif-leetcode/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
