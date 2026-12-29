@@ -8,6 +8,7 @@
 | [0014-longest-common-prefix](https://github.com/kaifglitch/kaif-leetcode/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/kaifglitch/kaif-leetcode/tree/master/0015-3sum) |
 | [0053-maximum-subarray](https://github.com/kaifglitch/kaif-leetcode/tree/master/0053-maximum-subarray) |
+| [0075-sort-colors](https://github.com/kaifglitch/kaif-leetcode/tree/master/0075-sort-colors) |
 | [0136-single-number](https://github.com/kaifglitch/kaif-leetcode/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/kaifglitch/kaif-leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0217-contains-duplicate](https://github.com/kaifglitch/kaif-leetcode/tree/master/0217-contains-duplicate) |
@@ -59,6 +60,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/kaifglitch/kaif-leetcode/tree/master/0015-3sum) |
+| [0075-sort-colors](https://github.com/kaifglitch/kaif-leetcode/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/kaifglitch/kaif-leetcode/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/kaifglitch/kaif-leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/kaifglitch/kaif-leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -67,6 +69,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/kaifglitch/kaif-leetcode/tree/master/0015-3sum) |
+| [0075-sort-colors](https://github.com/kaifglitch/kaif-leetcode/tree/master/0075-sort-colors) |
 | [0217-contains-duplicate](https://github.com/kaifglitch/kaif-leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/kaifglitch/kaif-leetcode/tree/master/0242-valid-anagram) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/kaifglitch/kaif-leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -384,4 +387,12 @@
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/kaifglitch/kaif-leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/kaifglitch/kaif-leetcode/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/kaifglitch/kaif-leetcode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
