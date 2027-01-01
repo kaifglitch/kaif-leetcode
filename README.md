@@ -129,6 +129,7 @@
 ## Recursion
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/kaifglitch/kaif-leetcode/tree/master/0231-power-of-two) |
 | [3483-unique-3-digit-even-numbers](https://github.com/kaifglitch/kaif-leetcode/tree/master/3483-unique-3-digit-even-numbers) |
 ## Enumeration
 |  |
@@ -219,6 +220,7 @@
 ## Math
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/kaifglitch/kaif-leetcode/tree/master/0231-power-of-two) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/kaifglitch/kaif-leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/kaifglitch/kaif-leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0836-rectangle-overlap](https://github.com/kaifglitch/kaif-leetcode/tree/master/0836-rectangle-overlap) |
@@ -344,6 +346,7 @@
 |  |
 | ------- |
 | [0136-single-number](https://github.com/kaifglitch/kaif-leetcode/tree/master/0136-single-number) |
+| [0231-power-of-two](https://github.com/kaifglitch/kaif-leetcode/tree/master/0231-power-of-two) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/kaifglitch/kaif-leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/kaifglitch/kaif-leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/kaifglitch/kaif-leetcode/tree/master/3644-maximum-k-to-sort-a-permutation) |
