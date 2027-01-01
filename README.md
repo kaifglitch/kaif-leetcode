@@ -22,6 +22,7 @@
 | [0704-binary-search](https://github.com/kaifglitch/kaif-leetcode/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/kaifglitch/kaif-leetcode/tree/master/0724-find-pivot-index) |
 | [0835-image-overlap](https://github.com/kaifglitch/kaif-leetcode/tree/master/0835-image-overlap) |
+| [0912-sort-an-array](https://github.com/kaifglitch/kaif-leetcode/tree/master/0912-sort-an-array) |
 | [1254-number-of-closed-islands](https://github.com/kaifglitch/kaif-leetcode/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/kaifglitch/kaif-leetcode/tree/master/1267-count-servers-that-communicate) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/kaifglitch/kaif-leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -78,6 +79,7 @@
 | [0217-contains-duplicate](https://github.com/kaifglitch/kaif-leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/kaifglitch/kaif-leetcode/tree/master/0242-valid-anagram) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/kaifglitch/kaif-leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0912-sort-an-array](https://github.com/kaifglitch/kaif-leetcode/tree/master/0912-sort-an-array) |
 | [1096-brace-expansion-ii](https://github.com/kaifglitch/kaif-leetcode/tree/master/1096-brace-expansion-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/kaifglitch/kaif-leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/kaifglitch/kaif-leetcode/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -332,6 +334,7 @@
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0912-sort-an-array](https://github.com/kaifglitch/kaif-leetcode/tree/master/0912-sort-an-array) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/kaifglitch/kaif-leetcode/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/kaifglitch/kaif-leetcode/tree/master/1882-process-tasks-using-servers) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/kaifglitch/kaif-leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -356,6 +359,7 @@
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/kaifglitch/kaif-leetcode/tree/master/0053-maximum-subarray) |
+| [0912-sort-an-array](https://github.com/kaifglitch/kaif-leetcode/tree/master/0912-sort-an-array) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/kaifglitch/kaif-leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Binary Indexed Tree
 |  |
@@ -410,4 +414,20 @@
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/kaifglitch/kaif-leetcode/tree/master/0278-first-bad-version) |
+## Merge Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/kaifglitch/kaif-leetcode/tree/master/0912-sort-an-array) |
+## Bucket Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/kaifglitch/kaif-leetcode/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/kaifglitch/kaif-leetcode/tree/master/0912-sort-an-array) |
+## Counting Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/kaifglitch/kaif-leetcode/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->
