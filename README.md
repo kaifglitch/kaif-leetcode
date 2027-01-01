@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/kaifglitch/kaif-leetcode/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/kaifglitch/kaif-leetcode/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/kaifglitch/kaif-leetcode/tree/master/0015-3sum) |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/kaifglitch/kaif-leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/kaifglitch/kaif-leetcode/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/kaifglitch/kaif-leetcode/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/kaifglitch/kaif-leetcode/tree/master/0075-sort-colors) |
@@ -172,6 +173,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/kaifglitch/kaif-leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/kaifglitch/kaif-leetcode/tree/master/0035-search-insert-position) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/kaifglitch/kaif-leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/kaifglitch/kaif-leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
